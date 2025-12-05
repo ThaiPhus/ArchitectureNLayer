@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|c:\\users\\tinab\\source\\repos\\365interndemoarchitecturenlayer\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|solutionrelative:service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|c:\\users\\tinab\\source\\repos\\365interndemoarchitecturenlayer\\interface\\service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|solutionrelative:interface\\service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|c:\\users\\tinab\\source\\repos\\365interndemoarchitecturenlayer\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|solutionrelative:ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|c:\\users\\tinab\\source\\repos\\365interndemoarchitecturenlayer\\entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B57960B-E497-48BD-B55E-EB3BE0420F87}|365InternDemoArchitectureNLayer.csproj|solutionrelative:entities\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Service\\CategoryService.cs",
+              "RelativeToolTip": "Service\\CategoryService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:47.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Interface\\Service\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Interface\\Service\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Interface\\Service\\ICategoryService.cs",
+              "RelativeToolTip": "Interface\\Service\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:33:29.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\EF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EF\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\EF\\AppDbContext.cs",
+              "RelativeToolTip": "EF\\AppDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:28:48.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Entities\\Movie.cs",
+              "RelativeDocumentMoniker": "Entities\\Movie.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\365InternDemoArchitectureNLayer\\Entities\\Movie.cs",
+              "RelativeToolTip": "Entities\\Movie.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:28:33.078Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
